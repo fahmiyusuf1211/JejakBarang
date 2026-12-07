@@ -1,0 +1,48 @@
+# Local secrets and environment configuration
+**/.env
+**/.env.*
+!**/.env.example
+
+# PHP / Laravel generated files and dependencies
+/backend/.agents/
+/backend/.claude/
+/backend/AGENTS.md
+/backend/CLAUDE.md
+/backend/vendor/
+/backend/node_modules/
+/backend/public/build/
+/backend/public/hot
+/backend/public/storage
+/backend/storage/logs/*
+!/backend/storage/logs/.gitignore
+/backend/storage/framework/cache/data/*
+!/backend/storage/framework/cache/data/.gitignore
+/backend/storage/framework/sessions/*
+!/backend/storage/framework/sessions/.gitignore
+/backend/storage/framework/views/*
+!/backend/storage/framework/views/.gitignore
+/backend/storage/app/public/*
+!/backend/storage/app/public/.gitignore
+/backend/bootstrap/cache/*.php
+/backend/database/database.sqlite
+
+# Flutter / Dart generated files
+/mobile/.idea/
+/mobile/android/build/
+/mobile/android/.kotlin/
+/mobile/.dart_tool/
+/mobile/build/
+/mobile/.flutter-plugins
+/mobile/.flutter-plugins-dependencies
+/mobile/android/local.properties
+/mobile/android/.gradle/
+/mobile/android/key.properties
+/mobile/android/app/*.jks
+
+# Local IDE configuration
+/.idea/
+/.vscode/
+
+# Local exports / generated archives
+/docs/lost_and_found.sql
+*.zip
